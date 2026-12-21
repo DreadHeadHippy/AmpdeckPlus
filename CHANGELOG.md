@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### 🔒 Security
+- **Patched development dependencies** — Upgraded ESLint to `10.17.0`, `cross-spawn` to `7.1.2`, `minimatch` to `11.0.21`, and `brace-expansion` to `5.1.6`. These are build and lint tools only; the shipped plugin is unchanged.
+
 ---
 
 ## [2.0.23] - 2026-09-16
