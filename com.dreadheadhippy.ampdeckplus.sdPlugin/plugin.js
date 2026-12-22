@@ -7,7 +7,7 @@
      */
 
     // Version
-    const VERSION = '2.0.21';
+    const VERSION = '2.0.23';
 
     // Action identifiers
     const ACTIONS = {

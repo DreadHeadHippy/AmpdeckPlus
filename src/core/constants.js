@@ -4,7 +4,7 @@
  */
 
 // Version
-export const VERSION = '2.0.21';
+export const VERSION = '2.0.23';
 
 // Action identifiers
 export const ACTIONS = {
